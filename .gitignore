@@ -4,6 +4,7 @@ cat > .gitignore <<'EOF'
 !.env.example
 log/*
 tmp/*
+.next
 vendor/bundle
 node_modules/
 .DS_Store
