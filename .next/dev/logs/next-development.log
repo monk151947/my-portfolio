@@ -90,3 +90,8 @@
 {"timestamp":"29:13:23.588","source":"Server","level":"LOG","message":"✓ Compiled in 167ms"}
 {"timestamp":"29:13:29.560","source":"Server","level":"LOG","message":"✓ Compiled in 68ms"}
 {"timestamp":"29:13:35.960","source":"Server","level":"LOG","message":"✓ Compiled in 43ms"}
+{"timestamp":"29:23:03.653","source":"Server","level":"LOG","message":"✓ Compiled in 346ms"}
+{"timestamp":"29:23:31.147","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"29:23:39.547","source":"Browser","level":"INFO","message":"Download the React DevTools for a better development experience: https://react.dev/link/react-devtools"}
+{"timestamp":"29:29:01.094","source":"Server","level":"LOG","message":"✓ Compiled in 48ms"}
+{"timestamp":"29:29:17.361","source":"Server","level":"LOG","message":"✓ Compiled in 67ms"}

@@ -72,15 +72,15 @@ export default function HeroSection({
                       <span className="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-cyan-500 text-slate-950 shadow-xs">
                         AWS Certified Architect
                       </span>
-                      <span className="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-amber-500 text-slate-950 shadow-xs">
+                      {/* <span className="px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-amber-500 text-slate-950 shadow-xs">
                         IRONMAN
-                      </span>
+                      </span> */}
                     </div>
                     <h2 className="text-xl sm:text-2xl font-extrabold tracking-tight leading-tight">
                       {profile.name}
                     </h2>
                     <p className="text-xs sm:text-sm text-slate-300 mt-0.5 font-medium">
-                      Lead Full-Stack Engineer (14+ Yrs) • Triathlete &amp; Coach
+                      Lead Full-Stack Engineer (14+ Yrs) 
                     </p>
                   </div>
                 </ShowcaseImage>

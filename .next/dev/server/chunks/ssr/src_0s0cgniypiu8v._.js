@@ -3755,25 +3755,15 @@ function HeroSection({ darkMode, cardSurface, mutedText, customProfilePhoto, onP
                                                     children: [
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
                                                             className: "flex flex-wrap items-center gap-1.5 mb-2",
-                                                            children: [
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                    className: "px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-cyan-500 text-slate-950 shadow-xs",
-                                                                    children: "AWS Certified Architect"
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/src/components/sections/HeroSection.jsx",
-                                                                    lineNumber: 72,
-                                                                    columnNumber: 23
-                                                                }, this),
-                                                                /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                                    className: "px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-amber-500 text-slate-950 shadow-xs",
-                                                                    children: "IRONMAN"
-                                                                }, void 0, false, {
-                                                                    fileName: "[project]/src/components/sections/HeroSection.jsx",
-                                                                    lineNumber: 75,
-                                                                    columnNumber: 23
-                                                                }, this)
-                                                            ]
-                                                        }, void 0, true, {
+                                                            children: /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                                className: "px-2.5 py-0.5 rounded-md text-[11px] font-bold bg-cyan-500 text-slate-950 shadow-xs",
+                                                                children: "AWS Certified Architect"
+                                                            }, void 0, false, {
+                                                                fileName: "[project]/src/components/sections/HeroSection.jsx",
+                                                                lineNumber: 72,
+                                                                columnNumber: 23
+                                                            }, this)
+                                                        }, void 0, false, {
                                                             fileName: "[project]/src/components/sections/HeroSection.jsx",
                                                             lineNumber: 71,
                                                             columnNumber: 21
@@ -3788,7 +3778,7 @@ function HeroSection({ darkMode, cardSurface, mutedText, customProfilePhoto, onP
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("p", {
                                                             className: "text-xs sm:text-sm text-slate-300 mt-0.5 font-medium",
-                                                            children: "Lead Full-Stack Engineer (14+ Yrs) • Triathlete & Coach"
+                                                            children: "Lead Full-Stack Engineer (14+ Yrs)"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/sections/HeroSection.jsx",
                                                             lineNumber: 82,
