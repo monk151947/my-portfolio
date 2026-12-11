@@ -32,7 +32,7 @@ var _s = __turbopack_context__.k.signature();
 function PortfolioContent() {
     _s();
     const [darkMode, setDarkMode] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(true);
-    const [focusMode, setFocusMode] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])('all');
+    const [focusMode, setFocusMode] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])('engineering');
     const [customProfilePhoto, setCustomProfilePhoto] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])(null);
     const [formData, setFormData] = (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$index$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["useState"])({
         name: '',
@@ -205,7 +205,7 @@ function PortfolioContent() {
         columnNumber: 5
     }, this);
 }
-_s(PortfolioContent, "uXmb3656htx3jFxnMxEiRm0Mlzc=");
+_s(PortfolioContent, "KJLqB+QEOwts4C1OOSIwBeT+x54=");
 _c = PortfolioContent;
 function App() {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$src$2f$components$2f$ui$2f$PortfolioErrorBoundary$2e$jsx__$5b$app$2d$client$5d$__$28$ecmascript$29$__["default"], {
@@ -1000,7 +1000,7 @@ const MEDIA_ASSETS = {
             title: 'Open-Water Swim & Transition',
             subtitle: '3.8 km Langkawi & 1.9 km Coastal Swims',
             tag: 'Discipline 01 • Swim',
-            src: 'https://ik.imagekit.io/nrywzlhms/13457_20251101_173055_582983997_original.JPG',
+            src: 'https://ik.imagekit.io/nrywzlhms/13457_20251101_093648_582908722_original.JPG',
             fallbackGradient: 'from-cyan-900 via-sky-900 to-slate-900'
         },
         {

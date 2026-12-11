@@ -83,3 +83,9 @@ FAM | META SEQ | SST SEQ         | RANGE
   0 | 00000053 | 00000052 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
   1 | 00000054 | 00000051 SST    | [==================================================================================================] | 00d1d7e31f34f21a-ffcc4ee0e49f2990 (0 MiB, fresh, 175548 bytes, 605 entries, 0 tombstones)
   2 | 00000055 | 00000050 SST    | [================================================================================================]   | 00d1d7e31f34f21a-f9dc060a043d6cdf (0 MiB, fresh, 192644 bytes, 45 entries, 0 tombstones)
+Time 2026-12-11T07:41:56.718989Z
+Commit 00000061 675 keys in 16ms 567µs
+FAM | META SEQ | SST SEQ         | RANGE
+  0 | 00000059 | 00000058 SST    |                                                                             O                        | c44bdff4074eecdb-c44bdff4074eecdb (0 MiB, fresh, 38 bytes, 1 entries, 0 tombstones)
+  2 | 00000060 | 00000056 SST    | [================================================================================================]   | 00d1d7e31f34f21a-f9dc060a043d6cdf (0 MiB, fresh, 191699 bytes, 45 entries, 0 tombstones)
+  1 | 00000061 | 00000057 SST    | [==================================================================================================] | 00d1d7e31f34f21a-ffcc4ee0e49f2990 (0 MiB, fresh, 182698 bytes, 629 entries, 0 tombstones)

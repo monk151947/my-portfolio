@@ -12,7 +12,7 @@ export const MEDIA_ASSETS = {
       title: 'Open-Water Swim & Transition',
       subtitle: '3.8 km Langkawi & 1.9 km Coastal Swims',
       tag: 'Discipline 01 • Swim',
-      src: 'https://ik.imagekit.io/nrywzlhms/13457_20251101_173055_582983997_original.JPG',
+      src: 'https://ik.imagekit.io/nrywzlhms/13457_20251101_093648_582908722_original.JPG',
       fallbackGradient: 'from-cyan-900 via-sky-900 to-slate-900',
     },
     {

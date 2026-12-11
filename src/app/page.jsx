@@ -13,7 +13,7 @@ import Footer from '../components/sections/Footer';
 
 function PortfolioContent() {
   const [darkMode, setDarkMode] = useState(true);
-  const [focusMode, setFocusMode] = useState('all');
+  const [focusMode, setFocusMode] = useState('engineering');
   const [customProfilePhoto, setCustomProfilePhoto] = useState(null);
   const [formData, setFormData] = useState({
     name: '',
