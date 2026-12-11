@@ -19,7 +19,7 @@ export const PORTFOLIO_DATA = {
     subheadline:
       '14+ years building resilient web, API, and cloud architectures across Finance, E-commerce, Healthcare, and Loyalty platforms—paired with the relentless discipline of an IRONMAN 140.6 triathlete, pacer, and endurance coach.',
     email: 'jagdish151947@gmail.com',
-    phone: '+91 9945318412',
+    phone: '91+ 9999999999',
     github: 'https://github.com/monk151947',
     stackoverflow: 'http://stackoverflow.com/users/1136813/jagdish-barabari',
     rubygems: 'https://rubygems.org/gems/infusion',
@@ -420,7 +420,7 @@ export const PORTFOLIO_DATA = {
         title: 'IRONMAN 140.6 Finisher',
         event: 'IRONMAN Malaysia — Langkawi (2025)',
         distance: '3.8 km Swim • 180 km Bike • 42.2 km Run',
-        badge: '140.6 IRONMAN',
+        badge: 'IRONMAN',
         description:
           'Completed the grueling full-distance tropical IRONMAN in Langkawi, demonstrating peak endurance across 226.2 km of open-water swimming, cycling, and marathon running.',
       },

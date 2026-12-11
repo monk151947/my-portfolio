@@ -991,8 +991,8 @@ __turbopack_context__.s([
     ()=>MEDIA_ASSETS
 ]);
 const MEDIA_ASSETS = {
-    profilePortrait: 'https://ik.imagekit.io/nrywzlhms/22470_20260222_123933_625825035_original.JPG',
-    heroEngineering: 'https://ik.imagekit.io/nrywzlhms/43451_138.jpg',
+    profilePortrait: 'https://ik.imagekit.io/nrywzlhms/Screenshot%202026-12-11%20at%205.07.50%20PM.png',
+    heroEngineering: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80',
     heroTriathlon: 'https://ik.imagekit.io/nrywzlhms/13457_20251101_093650_582908771_original.JPG',
     architectureBanner: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=80',
     triathlonGallery: [
@@ -3713,7 +3713,7 @@ function Footer({ darkMode, mutedText }) {
                         }, this),
                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                             className: mutedText,
-                            children: "Lead Software Engineer & IRONMAN 140.6 Finisher"
+                            children: "Lead Software Engineer & IRONMAN Finisher"
                         }, void 0, false, {
                             fileName: "[project]/src/components/sections/Footer.jsx",
                             lineNumber: 17,
@@ -4372,7 +4372,7 @@ function Navbar({ darkMode, onToggleDarkMode, focusMode, onChangeFocusMode, onNa
                                         }, this),
                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                             className: "text-[11px] font-medium tracking-wider uppercase text-cyan-500 dark:text-cyan-400",
-                                            children: "Architect • IRONMAN 140.6"
+                                            children: "Software Developer"
                                         }, void 0, false, {
                                             fileName: "[project]/src/components/sections/Navbar.jsx",
                                             lineNumber: 41,
@@ -5318,7 +5318,7 @@ const PORTFOLIO_DATA = {
         headline: 'Lead Full-Stack Software Engineer • AWS Certified Architect ',
         subheadline: '14+ years building resilient web, API, and cloud architectures across Finance, E-commerce, Healthcare, and Loyalty platforms—paired with the relentless discipline of an IRONMAN 140.6 triathlete, pacer, and endurance coach.',
         email: 'jagdish151947@gmail.com',
-        phone: '+91 9945318412',
+        phone: '91+ 9999999999',
         github: 'https://github.com/monk151947',
         stackoverflow: 'http://stackoverflow.com/users/1136813/jagdish-barabari',
         rubygems: 'https://rubygems.org/gems/infusion'
@@ -5822,7 +5822,7 @@ const PORTFOLIO_DATA = {
                 title: 'IRONMAN 140.6 Finisher',
                 event: 'IRONMAN Malaysia — Langkawi (2025)',
                 distance: '3.8 km Swim • 180 km Bike • 42.2 km Run',
-                badge: '140.6 IRONMAN',
+                badge: 'IRONMAN',
                 description: 'Completed the grueling full-distance tropical IRONMAN in Langkawi, demonstrating peak endurance across 226.2 km of open-water swimming, cycling, and marathon running.'
             },
             {

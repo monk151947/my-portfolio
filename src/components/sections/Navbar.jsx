@@ -39,7 +39,7 @@ export default function Navbar({ darkMode, onToggleDarkMode, focusMode, onChange
                 {profile.name}
               </span>
               <span className="text-[11px] font-medium tracking-wider uppercase text-cyan-500 dark:text-cyan-400">
-                Architect • IRONMAN 140.6
+                Software Developer 
               </span>
             </div>
           </button>

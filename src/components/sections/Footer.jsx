@@ -14,7 +14,7 @@ export default function Footer({ darkMode, mutedText }) {
         <div className="flex items-center gap-2.5">
           <span className="font-bold">{profile.name}</span>
           <span className={mutedText}>•</span>
-          <span className={mutedText}>Lead Software Engineer &amp; IRONMAN 140.6 Finisher</span>
+          <span className={mutedText}>Lead Software Engineer &amp; IRONMAN Finisher</span>
         </div>
         <div className={mutedText}>
           © {new Date().getFullYear()} {profile.name}. Built with precision &amp; endurance.
