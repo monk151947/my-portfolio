@@ -991,7 +991,7 @@ __turbopack_context__.s([
     ()=>MEDIA_ASSETS
 ]);
 const MEDIA_ASSETS = {
-    profilePortrait: 'https://ik.imagekit.io/nrywzlhms/Screenshot%202026-12-11%20at%205.07.50%20PM.png',
+    profilePortrait: 'https://ik.imagekit.io/nrywzlhms/Screenshot%202026-12-11%20at%207.15.04%20PM.png',
     heroEngineering: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80',
     heroTriathlon: 'https://ik.imagekit.io/nrywzlhms/13457_20251101_093650_582908771_original.JPG',
     architectureBanner: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=80',
