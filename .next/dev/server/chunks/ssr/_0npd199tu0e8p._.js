@@ -15,8 +15,8 @@ var __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist
 ;
 ;
 const metadata = {
-    title: 'Jagadeesh Barbari | Lead Full-Stack Engineer & Full IRONMAN 140.6 Finisher',
-    description: 'Portfolio of Jagadeesh Barbari — 14+ years in Full-Stack & AWS Cloud Architecture, Ruby on Rails, Node.js, NestJS, TypeScript, Go, and IRONMAN 140.6 Endurance Athlete & Coach.'
+    title: 'Jagadeesh Barbari | Lead Full-Stack Engineer',
+    description: '14+ years in Full-Stack & AWS Cloud Architecture, Ruby on Rails, Node.js, NestJS, TypeScript, Go, and IRONMAN 140.6 Endurance Athlete & Coach.'
 };
 function RootLayout({ children }) {
     return /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$rsc$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$rsc$5d$__$28$ecmascript$29$__["jsxDEV"])("html", {

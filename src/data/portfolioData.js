@@ -14,8 +14,8 @@ export const PORTFOLIO_DATA = {
   profile: {
     name: 'Jagadeesh Barbari',
     monogram: 'JB',
-    tagline: 'Lead Full-Stack Software Engineer • AWS Certified Architect • Full IRONMAN 140.6 Finisher',
-    headline: 'Engineering Scalable Systems & Going the Distance.',
+    tagline: 'Software Engineer by Profession. Endurance Athlete by Passion.',
+    headline: 'Lead Full-Stack Software Engineer • AWS Certified Architect ',
     subheadline:
       '14+ years building resilient web, API, and cloud architectures across Finance, E-commerce, Healthcare, and Loyalty platforms—paired with the relentless discipline of an IRONMAN 140.6 triathlete, pacer, and endurance coach.',
     email: 'jagdish151947@gmail.com',
@@ -417,7 +417,7 @@ export const PORTFOLIO_DATA = {
   endurance: {
     triathlon: [
       {
-        title: 'Full IRONMAN 140.6 Finisher',
+        title: 'IRONMAN 140.6 Finisher',
         event: 'IRONMAN Malaysia — Langkawi (2025)',
         distance: '3.8 km Swim • 180 km Bike • 42.2 km Run',
         badge: '140.6 IRONMAN',
