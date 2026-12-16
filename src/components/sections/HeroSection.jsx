@@ -192,6 +192,16 @@ export default function HeroSection({
               <ExternalLink className="w-3.5 h-3.5 opacity-60" />
             </a>
             <a
+              href={profile.freelancer}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border transition-colors ${cardSurface}`}
+            >
+              <GitBranch className="w-4 h-4 text-cyan-400" />
+              <span>Up Work (FreeLancer)</span>
+              <ExternalLink className="w-3.5 h-3.5 opacity-60" />
+            </a>
+            <a
               href={profile.stackoverflow}
               target="_blank"
               rel="noopener noreferrer"

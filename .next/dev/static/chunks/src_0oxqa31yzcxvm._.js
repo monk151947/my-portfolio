@@ -991,7 +991,7 @@ __turbopack_context__.s([
     ()=>MEDIA_ASSETS
 ]);
 const MEDIA_ASSETS = {
-    profilePortrait: 'https://ik.imagekit.io/nrywzlhms/Screenshot%202026-12-11%20at%207.15.04%20PM.png',
+    profilePortrait: 'https://ik.imagekit.io/nrywzlhms/WhatsApp%20Image%202026-12-15%20at%2020.50.30.jpeg?updatedAt=1797348066510',
     heroEngineering: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80',
     heroTriathlon: 'https://ik.imagekit.io/nrywzlhms/13457_20251101_093650_582908771_original.JPG',
     architectureBanner: 'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1800&q=80',
@@ -4125,20 +4125,20 @@ function HeroSection({ darkMode, cardSurface, mutedText, customProfilePhoto, onP
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                        href: profile.stackoverflow,
+                                        href: profile.freelancer,
                                         target: "_blank",
                                         rel: "noopener noreferrer",
                                         className: `inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border transition-colors ${cardSurface}`,
                                         children: [
-                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$layers$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Layers$3e$__["Layers"], {
-                                                className: "w-4 h-4 text-amber-400"
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$git$2d$branch$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__GitBranch$3e$__["GitBranch"], {
+                                                className: "w-4 h-4 text-cyan-400"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/HeroSection.jsx",
                                                 lineNumber: 200,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                children: "StackOverflow"
+                                                children: "Up Work (FreeLancer)"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/HeroSection.jsx",
                                                 lineNumber: 201,
@@ -4158,6 +4158,39 @@ function HeroSection({ darkMode, cardSurface, mutedText, customProfilePhoto, onP
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
+                                        href: profile.stackoverflow,
+                                        target: "_blank",
+                                        rel: "noopener noreferrer",
+                                        className: `inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border transition-colors ${cardSurface}`,
+                                        children: [
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$layers$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Layers$3e$__["Layers"], {
+                                                className: "w-4 h-4 text-amber-400"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/sections/HeroSection.jsx",
+                                                lineNumber: 210,
+                                                columnNumber: 15
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
+                                                children: "StackOverflow"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/sections/HeroSection.jsx",
+                                                lineNumber: 211,
+                                                columnNumber: 15
+                                            }, this),
+                                            /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$external$2d$link$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__ExternalLink$3e$__["ExternalLink"], {
+                                                className: "w-3.5 h-3.5 opacity-60"
+                                            }, void 0, false, {
+                                                fileName: "[project]/src/components/sections/HeroSection.jsx",
+                                                lineNumber: 212,
+                                                columnNumber: 15
+                                            }, this)
+                                        ]
+                                    }, void 0, true, {
+                                        fileName: "[project]/src/components/sections/HeroSection.jsx",
+                                        lineNumber: 204,
+                                        columnNumber: 13
+                                    }, this),
+                                    /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
                                         href: `mailto:${profile.email}`,
                                         className: `inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border transition-colors ${cardSurface}`,
                                         children: [
@@ -4165,20 +4198,20 @@ function HeroSection({ darkMode, cardSurface, mutedText, customProfilePhoto, onP
                                                 className: "w-4 h-4 text-cyan-400"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/HeroSection.jsx",
-                                                lineNumber: 208,
+                                                lineNumber: 218,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 children: profile.email
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/HeroSection.jsx",
-                                                lineNumber: 209,
+                                                lineNumber: 219,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/HeroSection.jsx",
-                                        lineNumber: 204,
+                                        lineNumber: 214,
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
@@ -4189,20 +4222,20 @@ function HeroSection({ darkMode, cardSurface, mutedText, customProfilePhoto, onP
                                                 className: "w-4 h-4 text-emerald-400"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/HeroSection.jsx",
-                                                lineNumber: 215,
+                                                lineNumber: 225,
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
                                                 children: profile.phone
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/HeroSection.jsx",
-                                                lineNumber: 216,
+                                                lineNumber: 226,
                                                 columnNumber: 15
                                             }, this)
                                         ]
                                     }, void 0, true, {
                                         fileName: "[project]/src/components/sections/HeroSection.jsx",
-                                        lineNumber: 211,
+                                        lineNumber: 221,
                                         columnNumber: 13
                                     }, this)
                                 ]
@@ -4236,26 +4269,26 @@ function HeroSection({ darkMode, cardSurface, mutedText, customProfilePhoto, onP
                                         children: metric.label
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/HeroSection.jsx",
-                                        lineNumber: 226,
+                                        lineNumber: 236,
                                         columnNumber: 15
                                     }, this),
                                     metric.accent === 'cyan' ? /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$cloud$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Cloud$3e$__["Cloud"], {
                                         className: "w-4 h-4 text-cyan-400/80"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/HeroSection.jsx",
-                                        lineNumber: 234,
+                                        lineNumber: 244,
                                         columnNumber: 17
                                     }, this) : /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$medal$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__$3c$export__default__as__Medal$3e$__["Medal"], {
                                         className: "w-4 h-4 text-amber-400/80"
                                     }, void 0, false, {
                                         fileName: "[project]/src/components/sections/HeroSection.jsx",
-                                        lineNumber: 236,
+                                        lineNumber: 246,
                                         columnNumber: 17
                                     }, this)
                                 ]
                             }, void 0, true, {
                                 fileName: "[project]/src/components/sections/HeroSection.jsx",
-                                lineNumber: 225,
+                                lineNumber: 235,
                                 columnNumber: 13
                             }, this),
                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$compiled$2f$react$2f$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$client$5d$__$28$ecmascript$29$__["jsxDEV"])("div", {
@@ -4263,18 +4296,18 @@ function HeroSection({ darkMode, cardSurface, mutedText, customProfilePhoto, onP
                                 children: metric.value
                             }, void 0, false, {
                                 fileName: "[project]/src/components/sections/HeroSection.jsx",
-                                lineNumber: 239,
+                                lineNumber: 249,
                                 columnNumber: 13
                             }, this)
                         ]
                     }, idx, true, {
                         fileName: "[project]/src/components/sections/HeroSection.jsx",
-                        lineNumber: 224,
+                        lineNumber: 234,
                         columnNumber: 11
                     }, this))
             }, void 0, false, {
                 fileName: "[project]/src/components/sections/HeroSection.jsx",
-                lineNumber: 222,
+                lineNumber: 232,
                 columnNumber: 7
             }, this)
         ]
@@ -5311,7 +5344,8 @@ const PORTFOLIO_DATA = {
         phone: '91+ 9999999999',
         github: 'https://github.com/monk151947',
         stackoverflow: 'http://stackoverflow.com/users/1136813/jagdish-barabari',
-        rubygems: 'https://rubygems.org/gems/infusion'
+        rubygems: 'https://rubygems.org/gems/infusion',
+        freelancer: 'https://www.upwork.com/freelancers/~01899036d9fa50da0e?mp_source=share'
     },
     navLinks: [
         {

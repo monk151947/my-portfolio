@@ -23,6 +23,7 @@ export const PORTFOLIO_DATA = {
     github: 'https://github.com/monk151947',
     stackoverflow: 'http://stackoverflow.com/users/1136813/jagdish-barabari',
     rubygems: 'https://rubygems.org/gems/infusion',
+    freelancer: 'https://www.upwork.com/freelancers/~01899036d9fa50da0e?mp_source=share'
   },
   navLinks: [
     { label: 'About', id: 'about' },
