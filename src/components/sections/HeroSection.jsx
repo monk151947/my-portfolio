@@ -219,11 +219,11 @@ export default function HeroSection({
               <span>{profile.email}</span>
             </a>
             <a
-              href="tel:+919945318412"
+              href="https://wa.me/9945318412"
               className={`inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border transition-colors ${cardSurface}`}
             >
               <Phone className="w-4 h-4 text-emerald-400" />
-              <span>{profile.phone}</span>
+              <span>WhatsApp Me</span>
             </a>
           </div>
         </div>

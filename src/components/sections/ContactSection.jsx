@@ -128,10 +128,10 @@ export default function ContactSection({ darkMode, cardSurface, mutedText, formD
                 <div className="min-w-0">
                   <div className={`text-xs font-medium ${mutedText}`}>Phone / WhatsApp</div>
                   <a
-                    href="tel:+919945318412"
+                    href="https://wa.me/9945318412"
                     className="font-semibold text-sm sm:text-base block hover:text-emerald-400"
                   >
-                    {profile.phone}
+                    WhatsApp Me
                   </a>
                 </div>
               </div>

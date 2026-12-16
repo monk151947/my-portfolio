@@ -19,7 +19,7 @@ export const PORTFOLIO_DATA = {
     subheadline:
       '14+ years building resilient web, API, and cloud architectures across Finance, E-commerce, Healthcare, and Loyalty platforms—paired with the relentless discipline of an IRONMAN 140.6 triathlete, pacer, and endurance coach.',
     email: 'jagdish151947@gmail.com',
-    phone: '91+ 9999999999',
+    phone: '91+ 9945318412',
     github: 'https://github.com/monk151947',
     stackoverflow: 'http://stackoverflow.com/users/1136813/jagdish-barabari',
     rubygems: 'https://rubygems.org/gems/infusion',

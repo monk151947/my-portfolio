@@ -1469,9 +1469,9 @@ function ContactSection({ darkMode, cardSurface, mutedText, formData, setFormDat
                                                             columnNumber: 19
                                                         }, this),
                                                         /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                                            href: "tel:+919945318412",
+                                                            href: "https://wa.me/9945318412",
                                                             className: "font-semibold text-sm sm:text-base block hover:text-emerald-400",
-                                                            children: profile.phone
+                                                            children: "WhatsApp Me"
                                                         }, void 0, false, {
                                                             fileName: "[project]/src/components/sections/ContactSection.jsx",
                                                             lineNumber: 130,
@@ -4150,7 +4150,7 @@ function HeroSection({ darkMode, cardSurface, mutedText, customProfilePhoto, onP
                                         columnNumber: 13
                                     }, this),
                                     /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("a", {
-                                        href: "tel:+919945318412",
+                                        href: "https://wa.me/9945318412",
                                         className: `inline-flex items-center gap-2 px-3.5 py-2 rounded-lg border transition-colors ${cardSurface}`,
                                         children: [
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])(__TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$lucide$2d$react$2f$dist$2f$esm$2f$icons$2f$phone$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__$3c$export__default__as__Phone$3e$__["Phone"], {
@@ -4161,7 +4161,7 @@ function HeroSection({ darkMode, cardSurface, mutedText, customProfilePhoto, onP
                                                 columnNumber: 15
                                             }, this),
                                             /*#__PURE__*/ (0, __TURBOPACK__imported__module__$5b$project$5d2f$node_modules$2f$next$2f$dist$2f$server$2f$route$2d$modules$2f$app$2d$page$2f$vendored$2f$ssr$2f$react$2d$jsx$2d$dev$2d$runtime$2e$js__$5b$app$2d$ssr$5d$__$28$ecmascript$29$__["jsxDEV"])("span", {
-                                                children: profile.phone
+                                                children: "WhatsApp Me"
                                             }, void 0, false, {
                                                 fileName: "[project]/src/components/sections/HeroSection.jsx",
                                                 lineNumber: 226,
@@ -5238,7 +5238,7 @@ const PORTFOLIO_DATA = {
         headline: 'Lead Full-Stack Software Engineer • AWS Certified Architect ',
         subheadline: '14+ years building resilient web, API, and cloud architectures across Finance, E-commerce, Healthcare, and Loyalty platforms—paired with the relentless discipline of an IRONMAN 140.6 triathlete, pacer, and endurance coach.',
         email: 'jagdish151947@gmail.com',
-        phone: '91+ 9999999999',
+        phone: '91+ 9945318412',
         github: 'https://github.com/monk151947',
         stackoverflow: 'http://stackoverflow.com/users/1136813/jagdish-barabari',
         rubygems: 'https://rubygems.org/gems/infusion',
