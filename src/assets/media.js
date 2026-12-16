@@ -1,6 +1,6 @@
 export const MEDIA_ASSETS = {
   profilePortrait:
-    'https://ik.imagekit.io/nrywzlhms/magichour_ai_image_editor-2026-12-15--1x-1-cmxour0sw039knn018i0oaf3b.png',
+    'https://ik.imagekit.io/nrywzlhms/WhatsApp%20Image%202026-12-15%20at%2020.50.30.jpeg?updatedAt=1797348066510',
   heroEngineering:
     'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80',
   heroTriathlon:
